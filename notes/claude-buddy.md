@@ -164,7 +164,19 @@ Two smaller pieces use the same pipe:
 
 You need macOS 14 or later, on Apple silicon or Intel.
 
-**Download.** Get `ClaudeBuddy-0.1.0.zip` from the
+**With Homebrew:**
+
+```sh
+brew tap shivamsingh262/tap
+brew trust shivamsingh262/tap   # Homebrew 7 and later
+brew install --cask claude-buddy
+xattr -dr com.apple.quarantine /Applications/ClaudeBuddy.app
+```
+
+The app isn't notarized, so the last line stops macOS from blocking its first
+launch.
+
+**Or download it.** Get `ClaudeBuddy-0.1.0.zip` from the
 [latest release](https://github.com/shivamsingh262/claude-buddy/releases/latest)
 and unzip it. Move the app into place, and clear the quarantine flag, since the
 app isn't notarized and macOS blocks the first launch otherwise:
