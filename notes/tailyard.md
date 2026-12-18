@@ -24,7 +24,9 @@ console, every LLM API call, and your Redis queues, in tabs, filterable by a
 request id. It's written in Go with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 
 ```sh
-brew install --cask shivamsingh262/tap/tailyard
+brew tap shivamsingh262/tap
+brew trust shivamsingh262/tap   # Homebrew 7 and later
+brew install --cask tailyard
 cd your-project
 tailyard -init      # writes an annotated tailyard.yml
 tailyard
