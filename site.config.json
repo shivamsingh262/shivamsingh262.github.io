@@ -65,6 +65,7 @@
   "projects": [
     { "repo": "factguard", "install": "pip install factguard" },
     { "repo": "tailyard", "install": "brew install shivamsingh262/tap/tailyard" },
+    { "repo": "claude-buddy" },
     { "repo": "moodline" },
     { "repo": "resume-pdf-builder" },
     { "repo": "grainfall" },
