@@ -40,12 +40,18 @@
   {
     "name": "claude-buddy",
     "url": "https://github.com/shivamsingh262/claude-buddy",
-    "homepage": null,
+    "homepage": "https://shivamsingh262.com/notes/claude-buddy/",
     "description": "An animated desktop buddy for macOS that shows what your Claude Code sessions are doing. Unofficial; not affiliated with Anthropic.",
     "language": "Swift",
     "stars": 0,
-    "topics": [],
-    "pushedAt": "2026-12-14T06:38:20Z"
+    "topics": [
+      "claude-code",
+      "claude-code-hooks",
+      "macos",
+      "menu-bar-app",
+      "swiftui"
+    ],
+    "pushedAt": "2026-12-18T06:08:29Z"
   },
   {
     "name": "moodline",

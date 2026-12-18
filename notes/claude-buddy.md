@@ -89,6 +89,9 @@ Some states took more than one event to get right:
   app keeps a set of ids per session, not a counter. A repeated start or a stop
   for an internal agent can't throw it off.
 
+There's more on these, event by event, in
+[Claude Code hooks: what each event tells you](/notes/claude-code-hooks-events/).
+
 ## Context and cost from the status line
 
 Hooks don't say how full the context window is or what a session has cost. The
@@ -159,8 +162,25 @@ Two smaller pieces use the same pipe:
 
 ## Setup
 
-You need macOS 14 or later and the Command Line Tools
-(`xcode-select --install`); full Xcode isn't needed.
+You need macOS 14 or later, on Apple silicon or Intel.
+
+**Download.** Get `ClaudeBuddy-0.1.0.zip` from the
+[latest release](https://github.com/shivamsingh262/claude-buddy/releases/latest)
+and unzip it. Move the app into place, and clear the quarantine flag, since the
+app isn't notarized and macOS blocks the first launch otherwise:
+
+```sh
+mkdir -p ~/Applications
+mv ~/Downloads/ClaudeBuddy-0.1.0/ClaudeBuddy.app ~/Applications/
+xattr -dr com.apple.quarantine ~/Applications/ClaudeBuddy.app
+open ~/Applications/ClaudeBuddy.app
+```
+
+On first launch, its **Setup & Health** window offers to connect Claude Code.
+It runs the install script in Terminal, so you see the change before it's made.
+
+**Or build it.** With the Command Line Tools (`xcode-select --install`; full
+Xcode isn't needed):
 
 ```sh
 git clone https://github.com/shivamsingh262/claude-buddy.git
